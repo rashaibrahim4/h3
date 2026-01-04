@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>إنشاء حساب</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-labelledby="signup-heading">
+      <h1 id="signup-heading">إنشاء حساب جديد</h1>
+      <p class="lead">سجّل حسابك للبدء باستخدام الخدمة. الحقول اللازمة مُعلَمة بنجمة *</p>
+
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <label for="fullname">الاسم الكامل <span aria-hidden="true">*</span></label>
+          <input id="fullname" name="fullname" type="text" required autocomplete="name" />
+          <small class="error" id="err-fullname" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">البريد الإلكتروني <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" required autocomplete="email" />
+          <small class="error" id="err-email" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="phone">الهاتف (اختياري)</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" />
+          <small class="error" id="err-phone" aria-live="polite"></small>
+        </div>
+
+        <div class="field pw-row">
+          <div style="flex:1">
+            <label for="password">كلمة المرور <span aria-hidden="true">*</span></label>
+            <input id="password" name="password" type="password" required autocomplete="new-password" />
+            <small class="error" id="err-password" aria-live="polite"></small>
+          </div>
+          <button type="button" class="pw-toggle" id="togglePw" aria-pressed="false" aria-label="إظهار كلمة المرور">👁️</button>
+        </div>
+
+        <div class="field">
+          <label for="confirm">تأكيد كلمة المرور <span aria-hidden="true">*</span></label>
+          <input id="confirm" name="confirm" type="password" required autocomplete="new-password" />
+          <small class="error" id="err-confirm" aria-live="polite"></small>
+        </div>
+
+        <div class="field checkbox">
+          <label>
+            <input id="terms" name="terms" type="checkbox" required />
+            أوافق على الشروط والأحكام <span aria-hidden="true">*</span>
+          </label>
+          <small class="error" id="err-terms" aria-live="polite"></small>
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="submitBtn">إنشاء الحساب</button>
+        </div>
+      </form>
+
+      <div id="success" class="success" hidden role="status" aria-live="polite">تم إنشاء الحساب بنجاح — (هذه صفحة تجريبية)</div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
